@@ -1,0 +1,35 @@
+
+body {
+    font-family: Arial;
+    background: #f4f6ff;
+    text-align: center;
+    margin: 0;
+}
+
+header, footer {
+    background: navy;
+    color: white;
+    padding: 15px;
+}
+
+nav a {
+    color: white;
+    margin: 5px;
+}
+
+section {
+    padding: 20px;
+}
+
+button {
+    background: navy;
+    color: white;
+    padding: 10px;
+    border: none;
+}
+
+@media (max-width: 600px) {
+    section {
+        padding: 10px;
+    }
+}
